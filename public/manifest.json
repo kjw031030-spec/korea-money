@@ -1,0 +1,10 @@
+{
+  "name": "K-STOCK DAILY",
+  "short_name": "K-STOCK",
+  "description": "매일 장 마감 후 관심 한국 주식 8개 시세·수급·AI 등락 이유 브리핑",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "orientation": "portrait"
+}
